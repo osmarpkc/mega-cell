@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Cell Ibiapaba - Tecnologia e Inovação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="img link/Captura de tela 2025-09-19 170332.png" type="image/x-icon">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#15ceb8',
+                        secondary: '#ef7a66',
+                        dark: '#040404',
+                        accent: '#574340',
+                        gray: {
+                            100: '#f8f9fa',
+                            200: '#e9ecef',
+                            300: '#dee2e6',
+                            400: '#ced4da',
+                            500: '#717c7c',
+                            600: '#6c757d',
+                            700: '#495057',
+                            800: '#343a40',
+                            900: '#212529',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Orbitron', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-primary': 'linear-gradient(135deg, #15ceb8 0%, #0e9c8c 100%)',
+                        'gradient-secondary': 'linear-gradient(135deg, #ef7a66 0%, #e05a4f 100%)',
+                        'gradient-dark': 'linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%)',
+                    },
+                    animation: {
+                        float: 'float 6s ease-in-out infinite',
+                        pulse: 'pulse 2s infinite',
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        pulse: {
+                            '0%, 100%': { opacity: 1 },
+                            '50%': { opacity: 0.5 },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: 0, transform: 'translateY(10px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        }
+                    },
+                    backdropBlur: {
+                        xs: '2px',
+                        sm: '4px',
+                        DEFAULT: '8px',
+                        md: '12px',
+                        lg: '16px',
+                        xl: '24px',
+                        '2xl': '40px',
+                        '3xl': '64px',
+                    },
+                    transitionTiming: {
+                        'in-out': 'cubic-bezier(0.4, 0, 0.2, 1)',
+                    },
+                    transitionDuration: {
+                        '400': '400ms',
+                    },
+                    boxShadow: {
+                        'glow': '0 0 10px rgba(21, 206, 184, 0.5)',
+                        'glow-hover': '0 0 15px rgba(21, 206, 184, 0.8)',
+                        'card': '0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 15px rgba(21, 206, 184, 0.3)',
+                    }
+                }
+            },
+            variants: {
+                extend: {
+                    backgroundImage: ['hover', 'focus'],
+                    transform: ['hover', 'group-hover'],
+                    scale: ['hover', 'group-hover'],
+                    rotate: ['hover', 'group-hover'],
+                    translate: ['hover', 'group-hover'],
+                    opacity: ['hover', 'group-hover'],
+                    backdropBlur: ['hover', 'focus'],
+                    borderColor: ['hover', 'focus'],
+                    boxShadow: ['hover', 'focus'],
+                },
+            },
+            plugins: [
+                require('@tailwindcss/forms'),
+                require('@tailwindcss/typography'),
+                require('@tailwindcss/aspect-ratio'),
+            ],
+        }
+    </script>
+    <link rel="shortcut icon" href="https://scontent-for2-2.cdninstagram.com/v/t51.2885-19/503537954_18162719797360085_3091155165877881963_n.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-for2-2.cdninstagram.com&_nc_cat=105&_nc_oc=Q6cZ2QGe5BEpjqazcFxfvh0aEY28hEwFX5E070LK0UrEYvDIvrerbywgmu7u-RmznGVfaxo&_nc_ohc=eCxgQSwXniIQ7kNvwGr6fcs&_nc_gid=EUfG-tjKAa2jsi9PJuiTUQ&edm=AP4sbd4BAAAA&ccb=7-5&oh=00_AfZZA2HUgaaBW20Upb5XWld2ErGtaqGHX4qwLX9jHrrciA&oe=68D3789A&_nc_sid=7a9f4b" type="image/x-icon">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#15ceb8',
+                        secondary: '#ef7a66',
+                        dark: '#040404',
+                        gray: {
+                            100: '#f8f9fa',
+                            200: '#e9ecef',
+                            300: '#dee2e6',
+                            400: '#ced4da',
+                            500: '#717c7c',
+                            600: '#6c757d',
+                            700: '#495057',
+                            800: '#343a40',
+                            900: '#212529',
+                        },
+                        accent: '#574340',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-primary': 'linear-gradient(135deg, #15ceb8 0%, #0e9c8c 100%)',
+                        'gradient-secondary': 'linear-gradient(135deg, #ef7a66 0%, #e05a4f 100%)',
+                        'dark-gradient': 'linear-gradient(135deg, #040404 0%, #1a1a1a 100%)',
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(21, 206, 184, 0.5)',
+                        'glow-hover': '0 0 20px rgba(21, 206, 184, 0.8)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-100 min-h-screen antialiased bg-cover bg-fixed overflow-x-hidden">
+    <!-- Animated Background -->
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute inset-0 bg-gradient-to-br from-dark via-gray-900 to-dark"></div>
+        <div class="absolute inset-0 opacity-20" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+        <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+    </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden py-4 border-t border-gray-800 mt-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#inicio" class="text-gray-300 hover:text-primary transition-colors duration-300">Início</a>
+                    <a href="#produtos" class="text-gray-300 hover:text-primary transition-colors duration-300">Produtos</a>
+                    <a href="#servicos" class="text-gray-300 hover:text-primary transition-colors duration-300">Serviços</a>
+                    <a href="#sobre" class="text-gray-300 hover:text-primary transition-colors duration-300">Sobre Nós</a>
+                    <a href="#contato" class="text-gray-300 hover:text-primary transition-colors duration-300">Contato</a>
+                    <a href="#contato" class="bg-gradient-to-r from-primary to-primary-dark text-white px-6 py-2 rounded-full font-medium text-center mt-2 w-full uppercase font-semibold hover:shadow-lg hover:shadow-primary/20 transition-all duration-300">
+                        Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img 
+                    src="https://i.ibb.co/CsvzNSBS/logo-mega-cell.jpg" 
+                    alt="Mega Cell Logo" 
+                    class="h-12 w-12 rounded-full object-cover border-2 border-primary"
+                >
+                <span class="text-2xl font-bold text-white">Mega Cell</span>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="font-medium text-gray-200 hover:text-primary transition-colors">Início</a>
+                <a href="#smartphones" class="font-medium text-gray-200 hover:text-primary transition-colors">Smartphones</a>
+                <a href="#laptops" class="font-medium text-gray-200 hover:text-primary transition-colors">Notebooks</a>
+                <a href="#acessorios" class="font-medium text-gray-200 hover:text-primary transition-colors">Acessórios</a>
+                <a href="#contato" class="font-medium text-gray-200 hover:text-primary transition-colors">Contato</a>
+            </nav>
+            
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-200 hover:text-primary transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+                <button class="text-gray-200 hover:text-primary relative transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span class="absolute -top-2 -right-2 bg-secondary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                </button>
+                <button class="md:hidden text-gray-200 hover:text-primary transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center text-center overflow-hidden pt-24">
+        <!-- Hero Content -->
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-6xl mx-auto">
+                <!-- Badge -->
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-primary/10 to-secondary/10 border border-white/5 backdrop-blur-sm mb-6 animate-fade-in">
+                    <span class="h-2 w-2 bg-primary rounded-full mr-2 animate-pulse"></span>
+                    <span class="text-sm font-medium text-primary">Inovação em Tecnologia Móvel</span>
+                </div>
+                
+                <!-- Main Heading -->
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 leading-tight">
+                    <span class="text-white">Explore o Futuro dos </span>
+                    <span class="text-gradient bg-clip-text">Dispositivos Móveis</span>
+                </h1>
+                
+                <!-- Subheading -->
+                <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
+                    Descubra uma nova era em tecnologia móvel com os melhores smartphones, acessórios e serviços técnicos especializados.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-wrap justify-center gap-6 mb-16">
+                    <a href="#produtos" class="group relative overflow-hidden px-8 py-4 rounded-full font-semibold text-lg bg-gradient-to-r from-primary to-secondary text-white transform transition-all duration-500 hover:shadow-xl hover:shadow-primary/20 hover:-translate-y-1">
+                        <span class="relative z-10">Explorar Produtos</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+                    </a>
+                    <a href="#contato" class="group relative overflow-hidden px-8 py-4 rounded-full font-semibold text-lg border-2 border-white/10 bg-white/5 backdrop-blur-sm text-white hover:border-primary/30 hover:bg-primary/5 transition-all duration-500 hover:-translate-y-1">
+                        <span class="relative z-10 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                            </svg>
+                            Fale Conosco
+                        </span>
+                    </a>
+                </div>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mt-16">
+                    <div class="bg-dark/70 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-lg hover:shadow-primary/10">
+                        <div class="text-4xl font-bold text-primary mb-2">+<span class="counter" data-target="1000">0</span></div>
+                        <div class="text-sm text-gray-400">Clientes Satisfeitos</div>
+                    </div>
+                    <div class="bg-dark/70 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-lg hover:shadow-primary/10">
+                        <div class="text-4xl font-bold text-secondary mb-2">+<span class="counter" data-target="500">0</span></div>
+                        <div class="text-sm text-gray-400">Produtos em Estoque</div>
+                    </div>
+                    <div class="bg-dark/70 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-lg hover:shadow-primary/10">
+                        <div class="text-4xl font-bold text-primary mb-2">+<span class="counter" data-target="10">0</span></div>
+                        <div class="text-sm text-gray-400">Anos de Experiência</div>
+                    </div>
+                    <div class="bg-dark/70 backdrop-blur-sm p-6 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-lg hover:shadow-primary/10">
+                        <div class="text-4xl font-bold text-secondary mb-2">+<span class="counter" data-target="100">0</span>%</div>
+                        <div class="text-sm text-gray-400">Garantia de Qualidade</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Featured Categories -->
+    <section id="categorias" class="py-24 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 -z-10">
+            <div class="absolute top-0 right-0 w-1/2 h-1/2 bg-gradient-to-br from-primary/5 to-transparent rounded-full filter blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-1/2 h-1/2 bg-gradient-to-tl from-secondary/5 to-transparent rounded-full filter blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-primary/10 to-secondary/10 border border-white/5 backdrop-blur-sm mb-4">
+                    <span class="h-2 w-2 bg-primary rounded-full mr-2 animate-pulse"></span>
+                    <span class="text-sm font-medium text-primary">Nossas Categorias</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Explore Nossos <span class="text-gradient">Produtos</span></h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
+            </div>
+            
+             <!-- Container da grid centralizada -->
+  <div class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Category 1 -->
+      <div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900 to-gray-800 p-0.5 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-card">
+        <div class="relative h-full bg-gray-900/80 backdrop-blur-sm p-6 rounded-2xl">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center mb-6 mx-auto transform transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-mobile-alt text-3xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Smartphones</h3>
+          <p class="text-gray-400 text-sm mb-6">Os modelos mais modernos com tecnologia de ponta e desempenho excepcional.</p>
+          <div class="absolute bottom-6 left-6 right-6">
+            <a href="#smartphones" class="inline-flex items-center text-sm font-medium text-primary group-hover:text-white transition-colors">
+              Explorar Coleção
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-20 h-20 bg-primary/5 rounded-full transform transition-all duration-500 group-hover:scale-150"></div>
+        </div>
+      </div>
+
+      <!-- Category 2 -->
+      <div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900 to-gray-800 p-0.5 hover:shadow-xl hover:shadow-secondary/10 transition-all duration-500 hover:-translate-y-2">
+        <div class="relative h-full bg-gray-900/80 backdrop-blur-sm p-6 rounded-2xl">
+          <div class="w-20 h-20 bg-gradient-to-br from-secondary/10 to-secondary/5 rounded-2xl flex items-center justify-center mb-6 mx-auto transform transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-headphones text-3xl text-secondary"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Acessórios</h3>
+          <p class="text-gray-400 text-sm mb-6">Proteção, estilo e funcionalidade para seu dispositivo móvel.</p>
+          <div class="absolute bottom-6 left-6 right-6">
+            <a href="#acessorios" class="inline-flex items-center text-sm font-medium text-secondary group-hover:text-white transition-colors">
+              Ver Acessórios
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-20 h-20 bg-secondary/5 rounded-full transform transition-all duration-500 group-hover:scale-150"></div>
+        </div>
+      </div>
+
+      <!-- Category 3 -->
+      <div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900 to-gray-800 p-0.5 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] hover:shadow-card">
+        <div class="relative h-full bg-gray-900/80 backdrop-blur-sm p-6 rounded-2xl">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center mb-6 mx-auto transform transition-all duration-500 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-tools text-3xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Assistência Técnica</h3>
+          <p class="text-gray-400 text-sm mb-6">Conserto profissional com garantia e peças originais para seu dispositivo.</p>
+          <div class="absolute bottom-6 left-6 right-6">
+            <a href="#servicos" class="inline-flex items-center text-sm font-medium text-primary group-hover:text-white transition-colors">
+              Conhecer Serviços
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-20 h-20 bg-primary/5 rounded-full transform transition-all duration-500 group-hover:scale-150"></div>
+        </div>
+      </div>
+
+      <!-- Category 4 (exemplo vazio, você pode trocar depois) -->
+      <div class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-gray-900 to-gray-800 p-0.5 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2">
+        <div class="relative h-full bg-gray-900/80 backdrop-blur-sm p-6 rounded-2xl">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary/10 to-primary/5 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+            <i class="fas fa-star text-3xl text-primary"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">videogames</h3>
+          <p class="text-gray-400 text-sm mb-6">playstation, xbox, nitendo</p>
+          <div class="absolute bottom-6 left-6 right-6">
+            <a href="#servicos" class="inline-flex items-center text-sm font-medium text-primary group-hover:text-white transition-colors">
+              Conhecer videogames
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-20 h-20 bg-primary/5 rounded-full transform transition-all duration-500 group-hover:scale-150"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+            
+            <div class="text-center mt-16">
+                <a href="#produtos" class="inline-flex items-center px-6 py-3 border-2 border-white/10 rounded-full font-medium text-white hover:bg-white/5 hover:border-primary/30 transition-all duration-300 group">
+                    Ver Todos os Produtos
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="py-20 relative">
+    <section id="smartphones" class="py-20 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark to-gray-900 -z-10"></div>
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 -z-10"></div>
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-primary font-semibold">Nossos Produtos</span>
+                <h2 class="text-4xl font-bold text-white mt-2">EM DESTAQUE</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-gray-800/50 backdrop-blur-sm rounded-xl overflow-hidden border border-gray-700/50 h-full flex flex-col transition-all duration-400 ease-[cubic-bezier(0.4,0,0.2,1)] hover:shadow-card hover:-translate-y-1 hover:border-primary/30">
+                    <div class="relative flex-grow flex items-center p-6">
+                        <img src="https://i.ibb.co/LXP0RZP0/iphone-14-pro-max.jpg" alt="iPhone 14" class="w-full h-56 object-contain">
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">-15%</div>
+                    </div>
+                    <div class="p-6 border-t border-gray-700/50">
+                        <span class="text-sm text-primary font-medium">Apple</span>
+                        <h3 class="text-xl font-bold text-white mb-2">iPhone 14 Pro Max</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <span class="ml-1 text-gray-400 text-sm">4.9</span>
+                                <span class="text-gray-600 text-sm ml-1">(128)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-white">R$ 8.999</span>
+                                <span class="text-sm text-gray-400 line-through ml-2">R$ 10.499</span>
+                            </div>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors shadow-lg hover:shadow-primary/30">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="bg-gray-800/50 backdrop-blur-sm rounded-xl overflow-hidden border border-gray-700/50 h-full flex flex-col transition-all duration-400 ease-[cubic-bezier(0.4,0,0.2,1)] hover:shadow-card hover:-translate-y-1 hover:border-primary/30">
+                    <div class="relative flex-grow flex items-center p-6">
+                        <img src="https://i.ibb.co/tMM3m14c/e339efd56b869f6a89daf54439feefda.jpg" alt="iPhone 14" class="w-full h-56 object-contain">
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">-15%</div>
+                    </div>
+                    <div class="p-6 border-t border-gray-700/50">
+                        <span class="text-sm text-primary font-medium">Samsung</span>
+                        <h3 class="text-xl font-bold text-white mb-2">Samsung galaxy S23 Ultra</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <span class="ml-1 text-gray-400 text-sm">4.9</span>
+                                <span class="text-gray-600 text-sm ml-1">(128)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-white">R$ 8.999</span>
+                                <span class="text-sm text-gray-400 line-through ml-2">R$ 10.499</span>
+                            </div>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors shadow-lg hover:shadow-primary/30">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="bg-gray-800/50 backdrop-blur-sm rounded-xl overflow-hidden border border-gray-700/50 h-full flex flex-col transition-all duration-400 ease-[cubic-bezier(0.4,0,0.2,1)] hover:shadow-card hover:-translate-y-1 hover:border-primary/30">
+                    <div class="relative flex-grow flex items-center p-6">
+                        <img src="https://i.ibb.co/zWtxdJJN/shco-2553-41fcocoiyh.png" alt="iPhone 14" class="w-full h-56 object-contain">
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">-15%</div>
+                    </div>
+                    <div class="p-6 border-t border-gray-700/50">
+                        <span class="text-sm text-primary font-medium">Sony</span>
+                        <h3 class="text-xl font-bold text-white mb-2">Playstation 5</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <span class="ml-1 text-gray-400 text-sm">4.9</span>
+                                <span class="text-gray-600 text-sm ml-1">(128)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-white">R$ 8.999</span>
+                                <span class="text-sm text-gray-400 line-through ml-2">R$ 10.499</span>
+                            </div>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors shadow-lg hover:shadow-primary/30">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="bg-gray-800/50 backdrop-blur-sm rounded-xl overflow-hidden border border-gray-700/50 h-full flex flex-col transition-all duration-400 ease-[cubic-bezier(0.4,0,0.2,1)] hover:shadow-card hover:-translate-y-1 hover:border-primary/30">
+                    <div class="relative flex-grow flex items-center p-6">
+                        <img src="https://i.ibb.co/FkjYqKFP/xbox-one-s-500-gb-seminovo-1339-1-6b8c5dcd45e03745ebecca642d8f1458.png" alt="iPhone 14" class="w-full h-56 object-contain">
+                        <div class="absolute top-4 right-4 bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full">-15%</div>
+                    </div>
+                    <div class="p-6 border-t border-gray-700/50">
+                        <span class="text-sm text-primary font-medium">Microsoft</span>
+                        <h3 class="text-xl font-bold text-white mb-2">xbox one s</h3>
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                </svg>
+                                <span class="ml-1 text-gray-400 text-sm">4.9</span>
+                                <span class="text-gray-600 text-sm ml-1">(128)</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-2xl font-bold text-white">R$ 8.999</span>
+                                <span class="text-sm text-gray-400 line-through ml-2">R$ 10.499</span>
+                            </div>
+                            <button class="bg-primary text-white p-2 rounded-full hover:bg-secondary transition-colors shadow-lg hover:shadow-primary/30">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more product cards as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="relative py-20 overflow-hidden bg-gradient-to-r from-primary to-secondary">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/45-degree-fabric-light.png')]"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Receba Ofertas Exclusivas</h2>
+                <p class="text-white/90 mb-8">Inscreva-se em nossa newsletter e receba descontos especiais e novidades em primeira mão!</p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                    <input type="email" placeholder="Seu melhor e-mail" class="flex-grow px-6 py-3 rounded-full border-0 focus:ring-2 focus:ring-white/20 bg-white/10 text-white placeholder-white/60 backdrop-blur-sm">
+                    <button type="submit" class="bg-white text-primary hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-colors shadow-lg hover:shadow-xl hover:-translate-y-0.5 transform transition-all duration-300">
+                        Inscrever-se
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative pt-20 pb-12 bg-dark">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 -z-10"></div>
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                    <img 
+                        src="https://i.ibb.co/CsvzNSBS/logo-mega-cell.jpg" 
+                        alt="Mega Cell Logo" 
+                        class="h-12 w-12 rounded-full object-cover border-2 border-primary"
+                    >
+                    <span class="text-2xl font-bold text-gray-200">Mega Cell</span>
+                    </div>
+                    <p class="text-gray-400">Sua loja de tecnologia com os melhores preços e produtos do mercado.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-white relative pb-3">Institucional
+                        <span class="absolute bottom-0 left-0 w-10 h-1 bg-gradient-to-r from-primary to-secondary rounded-full"></span>
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-primary rounded-full mr-2"></span>
+                            Sobre Nós
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-primary rounded-full mr-2"></span>
+                            Nossas Lojas
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-primary rounded-full mr-2"></span>
+                            Trabalhe Conosco
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-primary rounded-full mr-2"></span>
+                            Política de Privacidade
+                        </a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-white relative pb-3">Atendimento
+                        <span class="absolute bottom-0 left-0 w-10 h-1 bg-gradient-to-r from-secondary to-primary rounded-full"></span>
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-secondary rounded-full mr-2"></span>
+                            Central de Ajuda
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-secondary rounded-full mr-2"></span>
+                            Meus Pedidos
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-secondary rounded-full mr-2"></span>
+                            Trocas e Devoluções
+                        </a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors flex items-center">
+                            <span class="w-1 h-1 bg-secondary rounded-full mr-2"></span>
+                            Fale Conosco
+                        </a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-white relative pb-3">Contato
+                        <span class="absolute bottom-0 left-0 w-10 h-1 bg-gradient-to-r from-primary to-secondary rounded-full"></span>
+                    </h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start text-gray-400 mb-4 group">
+                            <div class="bg-primary/10 p-2 rounded-lg mr-3 group-hover:bg-primary/20 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="block text-white font-medium">Telefone</span>
+                                <a href="tel:888899999" class="hover:text-primary transition-colors">(88) 99999-9999</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start text-gray-400 mb-4 group">
+                            <div class="bg-primary/10 p-2 rounded-lg mr-3 group-hover:bg-primary/20 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="block text-white font-medium">E-mail</span>
+                                <a href="mailto:contato@megacell.com.br" class="hover:text-primary transition-colors">contato@megacell.com.br</a>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <!-- Social Media -->
+                    <div class="mt-6">
+                        <h4 class="text-lg font-semibold mb-4 text-white">Nos Acompanhe</h4>
+                        <div class="flex space-x-4">
+                            <!-- Instagram Button -->
+                            <a href="https://www.instagram.com/megacellibiapaba/" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md transition-all duration-300 hover:scale-110 hover:shadow-lg">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                            
+                            <!-- WhatsApp Button -->
+                            <a href="https://wa.me/5588999999999" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md transition-all duration-300 hover:scale-110 hover:shadow-lg">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </a>
+                            
+                            <!-- Facebook Button -->
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md transition-all duration-300 hover:scale-110 hover:shadow-lg">
+                                <i class="fab fa-facebook-f text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-center text-gray-400">&copy; 2023 Mega Cell. Todos os direitos reservados.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Termos de Uso</a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-gradient-to-br from-primary to-primary-dark text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl transition-all duration-300 opacity-0 invisible hover:shadow-2xl hover:-translate-y-1 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary/50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // Adjust for fixed header
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        const toggleBackToTop = () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.remove('invisible', 'opacity-0');
+                backToTopButton.classList.add('opacity-100');
+            } else {
+                backToTopButton.classList.remove('opacity-100');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        };
+
+        // Initial check
+        toggleBackToTop();
+        
+        // Listen for scroll events with throttling
+        let isScrolling;
+        window.addEventListener('scroll', () => {
+            window.clearTimeout(isScrolling);
+            isScrolling = setTimeout(toggleBackToTop, 50);
+        }, { passive: true });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                mobileMenuButton.setAttribute(
+                    'aria-expanded', 
+                    mobileMenu.classList.contains('hidden') ? 'false' : 'true'
+                );
+            });
+        }
+
+        // Animated counter
+        const animateCounter = (counter, target, duration = 2000) => {
+            const start = 0;
+            const startTime = performance.now();
+            const easeOutQuart = t => 1 - Math.pow(1 - t, 4);
+            
+            const updateCounter = (currentTime) => {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const easedProgress = easeOutQuart(progress);
+                const currentValue = Math.floor(start + (target - start) * easedProgress);
+                
+                counter.textContent = currentValue.toLocaleString();
+                
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    counter.textContent = target.toLocaleString();
+                }
+            };
+            
+            requestAnimationFrame(updateCounter);
+        };
+
+        // Initialize counter when stats section is in view
+        const statsSection = document.querySelector('.stats-section');
+        const counters = document.querySelectorAll('.counter');
+        
+        if (counters.length > 0) {
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        counters.forEach(counter => {
+                            const target = parseInt(counter.getAttribute('data-target'), 10);
+                            if (!isNaN(target)) {
+                                animateCounter(counter, target);
+                            }
+                        });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            if (statsSection) {
+                observer.observe(statsSection);
+            } else {
+                // Fallback if stats section not found
+                document.addEventListener('DOMContentLoaded', () => {
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'), 10);
+                        if (!isNaN(target)) {
+                            animateCounter(counter, target);
+                        }
+                    });
+                });
+            }
+        }
+
+        // Add animation classes on scroll
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('animate-fade-in');
+                }
+            });
+        };
+
+        // Initial check
+        animateOnScroll();
+        
+        // Listen for scroll events with throttling
+        window.addEventListener('scroll', animateOnScroll, { passive: true });
+    </script>
+</body>
+</html>
